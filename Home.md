@@ -1,0 +1,3 @@
+Welcome to the projeto-final wiki!
+
+Vamos criar um sistema de restaurante, voltado para o garçom. Nosso programa terá na pagina de inicio dois botões que levarao a paginas diferentes. Um deles é o botao da cozinha onde o cozinheiro vera o pedido a ser feito. O outro botão é o mapa das mesas, onde o garçom fara os pedidos dos clientes de acordo com a posição do cliente na mesa, esse sistema tera uma função cortesia que dara algo para a mesa quando essa gastar mais do que uma certa quantidade.
